@@ -2,7 +2,7 @@
 title: DevOps 學習筆記
 author: 24in
 ---
-跟著課程一步一步學 Git、GitHub 與 DevOps 的紀錄。
+跟著課程一步一步學 Git、GitHub 與 DevOps 學習紀錄。
 
 - [[notes/index|課程筆記]]（依課程分類：DevOps）
 
