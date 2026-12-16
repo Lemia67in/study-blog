@@ -1,0 +1,18 @@
+.DS_Store
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.obsidian
+.quartz-cache
+private/
+.replit
+replit.nix
+.quartz/
+quartz/cli/tui/dist/
+.turbo/
+
+# 24in
+# 不公開：原始素材與概念卡只留在自己電腦
+raw/
+wiki/
