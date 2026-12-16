@@ -18,7 +18,8 @@ tags: [git, github, 課程筆記, 作業]
 步驟 3～6 背後的觀念：[[notes/devops/01-Git基礎/L01-git-四個區域|Git 的四個區域]]。
 
 > 這次拆成兩個 repo：`devops-notes`（私人，放筆記，就是 `過程/`）和 `devops-wiki`（公開，放網站，就是 `過程/工作區/`）。
-> 原因：免費版 GitHub Pages 要求 repo 公開，公開 repo 的每個檔案別人都看得到。（觀念見 [[notes/devops/02-建立部落格/私人與公開repo|私人 repo 與公開 repo]]）
+> 原因：免費版 GitHub Pages 要求 repo 公開，公開 repo 的每個檔案別人都看得到。
+> 後來發現拆兩個 repo 是理解錯誤。過程理解錯誤：[[notes/devops/過程錯誤/私人與公開repo|以為保密要另開私人 repo]]；正確的觀念：[[notes/devops/02-建立部落格/一個公開repo與gitignore|2 觀念：一個公開 repo，誰看得到什麼]]
 
 ---
 
