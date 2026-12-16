@@ -1,6 +1,7 @@
 ---
 author: 24in
 title: 2 觀念：Git 的四個區域（add、commit、push）
+date: 2026-12-16
 tags: [git, 課程筆記, 教學]
 ---
 ![[L01-git-四個區域.png]]

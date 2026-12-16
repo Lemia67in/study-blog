@@ -1,6 +1,7 @@
 ---
 author: 24in
 title: 02 第二階段：建立部落格上線
+date: 2026-12-16
 ---
 照講義建立一個公開 repo（study-blog），整套 Quartz 和筆記都在裡面；push 之後 GitHub Actions 把筆記做成網站，再由 Pages 上線。
 
